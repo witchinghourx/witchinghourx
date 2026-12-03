@@ -7,7 +7,7 @@
 
 <i>𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠<i>
 
-<i> Feel free to interact with me anytime, preferably through whispers. I tend to be rather shy and offtab often, so it might take me a while to reply. If I come off as rude it is not my intention, especially towards people I don't know very well / strangers. In general, I'm not very sociable at first ...<i>
+<i> Feel free to interact with me anytime, preferably through whispers. I tend to be rather shy and offtab often, so it might take me a while to reply. If I come off as rude it is not my intention, especially towards people I don't know very well / strangers. I'm not very sociable at first ...<i>
 
  
   [𓊆 新book . sign 𓊇](https://snowroshi.atabook.org/)
