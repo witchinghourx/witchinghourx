@@ -1,9 +1,8 @@
 <div align="center">
 
 # <img width="734" height="263" alt="image" src="https://github.com/user-attachments/assets/45e2b455-d9f0-4caa-a614-1a745dbc752c" />
- />
 # "ちゃんと事実ばかり見ている。"
-<i>"ᴛʜᴇʏ ᴀʀᴇ ᴏɴʟʏ ʟᴏᴏᴋɪɴɢ ᴀᴛ ᴛʜᴇ ғᴀᴄᴛs." — ˢʰᵉᵉⁿᵃ ʳⁱⁿᵍᵒ, ᵐᵃ ᶜʰᵉʳⁱᵉ<i>
+<i>"That's my duty as a Watchful Eye."<i>
 <i>[꒰my new winter straw ! ! ! ꒱](https://candidsnow.straw.page/)<i>
 
 <i>𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠<i>
