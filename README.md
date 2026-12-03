@@ -1,6 +1,7 @@
 <div align="center">
 
-# <img width="674" height="220" alt="image" src="https://github.com/user-attachments/assets/654a3634-79e2-49f2-a6ed-47e7343b4cfa" />
+# <img width="734" height="263" alt="image" src="https://github.com/user-attachments/assets/45e2b455-d9f0-4caa-a614-1a745dbc752c" />
+ />
 # "ちゃんと事実ばかり見ている。"
 <i>"ᴛʜᴇʏ ᴀʀᴇ ᴏɴʟʏ ʟᴏᴏᴋɪɴɢ ᴀᴛ ᴛʜᴇ ғᴀᴄᴛs." — ˢʰᵉᵉⁿᵃ ʳⁱⁿᵍᵒ, ᵐᵃ ᶜʰᵉʳⁱᵉ<i>
 <i>[꒰my new winter straw ! ! ! ꒱](https://candidsnow.straw.page/)<i>
