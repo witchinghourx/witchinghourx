@@ -7,7 +7,7 @@
 
 <i>𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠<i>
 
-<i>I'm absolutely open to making new friends! Whispers are preferred for interaction, or you can visit the two links below for my ata and straw! (˶˃ᆺ˂˶) ㅤㅤㅤㅤㅤㅤㅤI usually don't stay in one specific spot, but I do have areas that I visit most often! 𝗜'𝗺 𝘃𝗲𝗿𝘆 𝘃𝗲𝗿𝘆 𝘀𝗵𝘆❟ 𝘀𝗼 𝗜 𝗺𝗶𝗴𝗵𝘁 𝗻𝗼𝘁 𝗮𝗻𝘀𝘄𝗲𝗿❟ 𝗯𝘂𝘁 𝗜'𝗺 𝗻𝗼𝘁 𝗺𝗮𝗱 𝗮𝘁 𝘆𝗼𝘂!!<i>
+<i> Feel free to interact with me anytime, preferably through whispers. I tend to be rather shy and offtab often, so it might take me a while to reply. If I come off as rude it is not my intention, especially towards people I don't know very well / strangers. <i>
 
  
   [꒰atabook꒱](https://snowroshi.atabook.org/)
