@@ -13,17 +13,13 @@
   [𓊆 新book . sign 𓊇](https://snowroshi.atabook.org/)
   [𓊆 default sp . draw 𓊇](https://mezzzzanotte.straw.page/)
 
-<img width="471" height="183" alt="image" src="https://github.com/user-attachments/assets/123527cb-9716-4ea4-af57-0d74d976fb73" />
+<img width="1116" height="266" alt="image" src="https://github.com/user-attachments/assets/785fad49-24bc-41af-8a64-d4d1b2f92303" />
 
 
 <i>𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠<i>
 
 [𓊆 do not interact . read 𓊇](https://listography.com/1745321793?m=0580652416)
 
-I beg of you to read this before carrying interaction to the next level. DNI goes for people who associate with those traits or actively have friends who do. Not included in the list are yumeshippers: if you're a yume, very specifically a nonsharing Russia yume, for your comfort I discourage interaction. I don't have anything against you, but you should know I talk about him often. 
 
-Things you should know about me: If you're not comfortable with my behaviour once I get close to you, please say so. I don't wish to annoy anyone. It's likely that I'll make lewd jokes, with or without tone tags, and playfully tease my friends. If you're not okay with it, inform me immediately.
-
-<img width="480" height="130" alt="image" src="https://github.com/user-attachments/assets/36247926-2d4b-446a-b9e5-d62299036b62" />
 
 
