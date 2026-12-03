@@ -13,9 +13,8 @@
   [𓊆 新book . sign 𓊇](https://snowroshi.atabook.org/)
   [꒰default sp . draw ꒱](https://mezzzzanotte.straw.page/)
 
+<img width="471" height="183" alt="image" src="https://github.com/user-attachments/assets/123527cb-9716-4ea4-af57-0d74d976fb73" />
 
-  
-<img width="742" height="224" alt="image" src="https://github.com/user-attachments/assets/0ab05cf4-ce86-438c-b40e-59a53e60a273" />
 
 <i>𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠<i>
 
