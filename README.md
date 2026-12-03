@@ -11,14 +11,14 @@
 
  
   [𓊆 新book . sign 𓊇](https://snowroshi.atabook.org/)
-  [꒰default sp . draw ꒱](https://mezzzzanotte.straw.page/)
+  [𓊆 default sp . draw 𓊇](https://mezzzzanotte.straw.page/)
 
 <img width="471" height="183" alt="image" src="https://github.com/user-attachments/assets/123527cb-9716-4ea4-af57-0d74d976fb73" />
 
 
 <i>𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠<i>
 
-[꒰dni list꒱](https://listography.com/1745321793?m=0580652416)
+[𓊆 do not interact . read 𓊇](https://listography.com/1745321793?m=0580652416)
 
 I beg of you to read this before carrying interaction to the next level. DNI goes for people who associate with those traits or actively have friends who do. Not included in the list are yumeshippers: if you're a yume, very specifically a nonsharing Russia yume, for your comfort I discourage interaction. I don't have anything against you, but you should know I talk about him often. 
 
