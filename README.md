@@ -10,10 +10,9 @@
 <i> Feel free to interact with me anytime, preferably through whispers. I tend to be rather shy and offtab often, so it might take me a while to reply. If I come off as rude it is not my intention, especially towards people I don't know very well / strangers. In general, I'm not very sociable at first ...<i>
 
  
-  [꒰atabook꒱](https://snowroshi.atabook.org/)
-  [꒰strawpage꒱](https://mezzzzanotte.straw.page/)
-  [꒰guns!꒱](https://guns.lol/coffeecivet)
-  [꒰my ponies!꒱](https://mezzzzanotte.straw.page/myponies)
+  [𓊆 新book . sign 𓊇](https://snowroshi.atabook.org/)
+  [꒰default sp . draw ꒱](https://mezzzzanotte.straw.page/)
+
 
   
 <img width="742" height="224" alt="image" src="https://github.com/user-attachments/assets/0ab05cf4-ce86-438c-b40e-59a53e60a273" />
