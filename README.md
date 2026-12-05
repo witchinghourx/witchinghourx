@@ -12,7 +12,7 @@
  
   [𓊆 新book . sign 𓊇](https://snowroshi.atabook.org/)
   [𓊆 default sp . draw 𓊇](https://mezzzzanotte.straw.page/)
-  [𓊆 colourmytree . xmas exclusive 𓊇](https://mezzzzanotte.straw.page/)
+  [𓊆 colourmytree . xmas exclusive 𓊇](https://colormytree.me/2026/01KD16YQBYKRX29H2PJ9NT6A8H)
 
 <img width="1116" height="266" alt="image" src="https://github.com/user-attachments/assets/785fad49-24bc-41af-8a64-d4d1b2f92303" />
 
