@@ -22,6 +22,6 @@
 [𓊆 do not interact . read 𓊇](https://listography.com/1745321793?m=0580652416)
 
 
-<img width="100" height="100" alt="transparent olly" src="https://github.com/user-attachments/assets/d7bcb4a0-3f7a-4920-9b48-4acd9a87229e" />
+<img width="170" height="170" alt="transparent olly" src="https://github.com/user-attachments/assets/d7bcb4a0-3f7a-4920-9b48-4acd9a87229e" />
 
 
