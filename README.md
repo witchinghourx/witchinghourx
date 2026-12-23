@@ -9,6 +9,8 @@
 
 <i> Feel free to interact with me anytime, preferably through whispers. I tend to be rather shy and offtab often, so it might take me a while to reply. If I come off as rude it is not my intention, especially towards people I don't know very well / strangers. I'm not very sociable at first ...<i>
 
+ ***I might interact through actions and expressions if you're sitting with me, but not talk. Don't worry, I'm just very shy..***
+
  
   [𓊆 新book . sign 𓊇](https://snowroshi.atabook.org/)
   [𓊆 default sp . draw 𓊇](https://mezzzzanotte.straw.page/)
